@@ -1,0 +1,26 @@
+# Azure Container Apps deployment for DealDesk AI
+# Deploy with: az containerapp create --resource-group dealdesk-rg --source .
+
+api:
+  name: dealdesk-api
+  image: dealdeskregistry.azurecr.io/dealdesk-api:latest
+  targetPort: 8000
+  ingress: external
+  env:
+    - name: OPENAI_API_KEY
+      secretRef: openai-api-key
+    - name: ENVIRONMENT
+      value: production
+    - name: VECTOR_DB_PATH
+      value: /app/vectordb
+
+ui:
+  name: dealdesk-ui
+  image: dealdeskregistry.azurecr.io/dealdesk-ui:latest
+  targetPort: 8501
+  ingress: external
+  env:
+    - name: API_BASE_URL
+      value: https://dealdesk-api.azurecontainerapps.io
+    - name: ENVIRONMENT
+      value: production

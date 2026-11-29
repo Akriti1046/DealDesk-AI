@@ -1,0 +1,85 @@
+# DealDesk Customer Case Studies
+
+## Case Study: FinTech ROI - StripePay
+
+**Industry:** Financial Technology  
+**Customer:** StripePay (Series A startup, 50 sales reps)  
+**Challenge:** Slow quote turnaround, inconsistent pricing, no CRM integration  
+**Solution:** DealDesk Professional with Salesforce integration  
+**Results:**  
+- 40% reduction in quote generation time  
+- 25% increase in win rate  
+- $1.2M additional annual recurring revenue  
+- ROI achieved in 6 months  
+
+**Quote from Customer:** "DealDesk transformed our sales process. Our reps can now generate quotes in minutes instead of hours." — VP of Sales, StripePay
+
+---
+
+## Case Study: Retail Revenue Boost - FashionHub
+
+**Industry:** Retail / E-commerce  
+**Customer:** FashionHub (500+ sales associates)  
+**Challenge:** Complex product bundling, multi-currency pricing for international stores  
+**Solution:** DealDesk Enterprise with multi-currency and CPQ  
+**Results:**  
+- 30% increase in average deal size  
+- $2.5M additional revenue in first year  
+- 99.9% pricing accuracy  
+- 50% faster quote approvals  
+
+---
+
+## Case Study: Manufacturing Cost Reduction - AutoParts Inc
+
+**Industry:** Manufacturing  
+**Customer:** AutoParts Inc (200 sales reps globally)  
+**Challenge:** Manual contract amendments, slow renewal process, revenue leakage  
+**Solution:** DealDesk Enterprise with contract management  
+**Results:**  
+- $850,000 annual contract value (ACV) protected  
+- 60% reduction in contract processing time  
+- 15% reduction in revenue leakage  
+- 90% renewal rate (up from 72%)
+
+---
+
+## Case Study: Healthcare Efficiency - MediCare Solutions
+
+**Industry:** Healthcare / SaaS  
+**Customer:** MediCare Solutions (100 sales reps)  
+**Challenge:** HIPAA-compliant quoting, long sales cycles  
+**Solution:** DealDesk Enterprise with SOC 2 compliance features  
+**Results:**  
+- 30% efficiency gain in sales operations  
+- Sales cycle reduced from 90 to 60 days  
+- 100% HIPAA-compliant document handling  
+- $3.1M new ARR in 12 months
+
+---
+
+## Case Study: Telecom International Expansion - GlobalTel
+
+**Industry:** Telecommunications  
+**Customer:** GlobalTel (300 sales reps across 15 countries)  
+**Challenge:** International expansion, localized pricing, multi-language support  
+**Solution:** DealDesk Enterprise with multi-currency and data residency  
+**Results:**  
+- $4.2M annual recurring revenue from new markets  
+- Successfully launched in 8 new countries  
+- Localized pricing in 12 currencies  
+- Data residency compliance in EU and APAC
+
+---
+
+## Case Study: Series A Startup - CloudScale
+
+**Industry:** SaaS / Cloud Infrastructure  
+**Customer:** CloudScale (Series A, 30 sales reps)  
+**Challenge:** Rapid scaling, need for professional sales processes  
+**Solution:** DealDesk Growth with HubSpot integration  
+**Results:**  
+- 2x sales team productivity  
+- $1.8M new business in 6 months  
+- Seamless HubSpot CRM integration  
+- Onboarded in 3 weeks

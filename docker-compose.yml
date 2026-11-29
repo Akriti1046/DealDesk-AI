@@ -1,0 +1,37 @@
+version: "3.8"
+
+services:
+  dealdesk-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dealdesk-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./vectordb:/app/vectordb
+      - ./data:/app/data
+    depends_on:
+      - dealdesk-ui
+    restart: unless-stopped
+
+  dealdesk-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    container_name: dealdesk-ui
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - API_BASE_URL=http://dealdesk-api:8000
+    depends_on:
+      - dealdesk-api
+    restart: unless-stopped
+
+networks:
+  default:
+    name: dealdesk-network

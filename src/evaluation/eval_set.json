@@ -1,0 +1,254 @@
+{
+  "evaluation_set": [
+    {
+      "id": "Q001",
+      "question": "What are the pricing tiers for DealDesk Enterprise?",
+      "expected_keywords": ["Enterprise", "pricing", "tier", "$"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q002",
+      "question": "What are the key features of the DealDesk CRM integration?",
+      "expected_keywords": ["CRM", "integration", "features", "Salesforce"],
+      "category": "product"
+    },
+    {
+      "id": "Q003",
+      "question": "Which case study demonstrates ROI for a fintech customer?",
+      "expected_keywords": ["fintech", "case study", "ROI", "customer"],
+      "category": "case-study"
+    },
+    {
+    {
+      "id": "Q021",
+      "question": "What is the upsell path from Professional to Enterprise?",
+      "expected_keywords": ["upsell", "Professional", "Enterprise", "path"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q022",
+      "question": "Which case study shows cost reduction for a logistics company?",
+      "expected_keywords": ["logistics", "cost reduction", "case study"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q023",
+      "question": "What are the API rate limits for DealDesk?",
+      "expected_keywords": ["API", "rate limit", "requests"],
+      "category": "product"
+    },
+    {
+      "id": "Q024",
+      "question": "Does DealDesk support SSO and SAML authentication?",
+      "expected_keywords": ["SSO", "SAML", "authentication"],
+      "category": "product"
+    },
+    {
+      "id": "Q025",
+      "question": "What is the average deal size for DealDesk Professional?",
+      "expected_keywords": ["deal size", "Professional", "average", "$"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q026",
+      "question": "How does DealDesk handle contract amendments?",
+      "expected_keywords": ["amendment", "contract", "process"],
+      "category": "product"
+    },
+    {
+      "id": "Q027",
+      "question": "Which case study features a Series A startup?",
+      "expected_keywords": ["Series A", "startup", "case study"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q028",
+      "question": "What is the renewal rate for DealDesk Enterprise customers?",
+      "expected_keywords": ["renewal rate", "Enterprise", "%"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q029",
+      "question": "What payment methods does DealDesk accept?",
+      "expected_keywords": ["payment", "method", "credit card", "invoice"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q030",
+      "question": "What is the SLA for DealDesk support?",
+      "expected_keywords": ["SLA", "support", "response time"],
+      "category": "product"
+    },
+    {
+      "id": "Q031",
+      "question": "Can DealDesk handle complex product bundling?",
+      "expected_keywords": ["bundling", "product", "complex", "CPQ"],
+      "category": "product"
+    },
+    {
+      "id": "Q032",
+      "question": "What was the annual recurring revenue from the telecom case study?",
+      "expected_keywords": ["telecom", "ARR", "case study", "$"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q033",
+      "question": "What onboarding timeline should new customers expect?",
+      "expected_keywords": ["onboarding", "timeline", "weeks", "customer"],
+      "category": "product"
+    },
+    {
+      "id": "Q034",
+      "question": "Does DealDesk offer non-profit pricing?",
+      "expected_keywords": ["non-profit", "pricing", "discount"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q035",
+      "question": "What are the system requirements for DealDesk?",
+      "expected_keywords": ["system requirements", "browser", "internet"],
+      "category": "product"
+    },
+    {
+      "id": "Q036",
+      "question": "Which case study shows international expansion?",
+      "expected_keywords": ["international", "expansion", "case study"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q037",
+      "question": "What is the difference between DealDesk CPQ and CRM?",
+      "expected_keywords": ["CPQ", "CRM", "difference"],
+      "category": "product"
+    },
+    {
+      "id": "Q038",
+      "question": "How does DealDesk calculate commission?",
+      "expected_keywords": ["commission", "calculate", "sales rep"],
+      "category": "product"
+    },
+    {
+      "id": "Q039",
+      "question": "What is the churn rate for DealDesk Professional?",
+      "expected_keywords": ["churn rate", "Professional", "%"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q040",
+      "question": "What are the upcoming features in the DealDesk roadmap?",
+      "expected_keywords": ["roadmap", "upcoming", "features"],
+      "category": "product"
+    }
+  ],
+  "metadata": {
+    "total_questions": 40,
+    "categories": {
+      "pricing": 10,
+      "product": 18,
+      "case-study": 12
+    },
+    "created_date": "2024-01-15",
+    "version": "1.0"
+  }
+}
+      "id": "Q004",
+      "question": "What is the implementation timeline for DealDesk CPQ?",
+      "expected_keywords": ["implementation", "timeline", "CPQ", "weeks"],
+      "category": "product"
+    },
+    {
+      "id": "Q005",
+      "question": "Does DealDesk offer volume discounts for teams over 100 seats?",
+      "expected_keywords": ["volume", "discount", "100", "seats"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q006",
+      "question": "What security certifications does DealDesk hold?",
+      "expected_keywords": ["SOC 2", "ISO", "security", "certification"],
+      "category": "product"
+    },
+    {
+      "id": "Q007",
+      "question": "Can DealDesk integrate with HubSpot and Microsoft Dynamics?",
+      "expected_keywords": ["HubSpot", "Dynamics", "integration"],
+      "category": "product"
+    },
+    {
+      "id": "Q008",
+      "question": "What was the outcome of the retail case study with DealDesk?",
+      "expected_keywords": ["retail", "case study", "outcome", "revenue"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q009",
+      "question": "What is the starting price for DealDesk Professional?",
+      "expected_keywords": ["Professional", "price", "starting", "$"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q010",
+      "question": "How does DealDesk handle multi-currency pricing?",
+      "expected_keywords": ["multi-currency", "pricing", "currency"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q011",
+      "question": "What support tiers are available for DealDesk customers?",
+      "expected_keywords": ["support", "tier", "customer", "SLA"],
+      "category": "product"
+    },
+    {
+      "id": "Q012",
+      "question": "Which healthcare customer saw a 30% efficiency gain?",
+      "expected_keywords": ["healthcare", "30%", "efficiency", "case study"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q013",
+      "question": "What is the contract renewal process for DealDesk?",
+      "expected_keywords": ["renewal", "contract", "process"],
+      "category": "product"
+    },
+    {
+      "id": "Q014",
+      "question": "Does DealDesk offer a free trial or proof of concept?",
+      "expected_keywords": ["free trial", "proof of concept", "POC"],
+      "category": "pricing"
+    },
+    {
+      "id": "Q015",
+      "question": "What are the main differentiators of DealDesk vs competitors?",
+      "expected_keywords": ["differentiator", "competitor", "advantage"],
+      "category": "product"
+    },
+    {
+      "id": "Q016",
+      "question": "How long is the typical sales cycle for DealDesk Enterprise?",
+      "expected_keywords": ["sales cycle", "Enterprise", "weeks", "months"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q017",
+      "question": "What data residency options does DealDesk support?",
+      "expected_keywords": ["data residency", "region", "storage"],
+      "category": "product"
+    },
+    {
+      "id": "Q018",
+      "question": "What was the ACV of the manufacturing case study?",
+      "expected_keywords": ["manufacturing", "ACV", "case study", "$"],
+      "category": "case-study"
+    },
+    {
+      "id": "Q019",
+      "question": "Can DealDesk be deployed on-premise?",
+      "expected_keywords": ["on-premise", "deployment", "on-prem"],
+      "category": "product"
+    },
+    {
+      "id": "Q020",
+      "question": "What training resources are available for new DealDesk users?",
+      "expected_keywords": ["training", "resources", "onboarding", "users"],
+      "category": "product"
+    }
